@@ -5,23 +5,20 @@ PDAC is notoriously difficult to treat, and it is also known for its very dynami
 
 
 # The repository outline is as follows 
-code/
-├── main_pipeline.R          # Main scRNA-seq pipeline: data loading → QC → integration → DE → pathways
-│
-├── analysis/
-│   ├── epithelial_cells_analysis.R
-│   ├── infercnv.R
-│   └── cellchat.R
-│
-├── functions/
-│   ├── cellchat_fun.R
-│   ├── doublet_fun.R
-│   ├── gsea_fun.R            # renamed from: old functions.R
-│   └── themes.R
-│
-└── data_inputs/
+
+code
+├── cellchat.R
+├── cell_chat_fun.R
+├── doublet_fun.R
+├── epithlial_cells_analysis.r
+├── infercnv.R
+├── main_code.R   # Main scRNA-seq pipeline
+├── old functions.R
+├── themes.R
+ csv
     ├── hg38_gencode_v27.tsv
-    ├── P03_annotations.tsv
-    ├── ss.xlsx               # sample sheet
     ├── moffitt.xlsx
-    └── moffitt_metadata.xlsx
+    ├── mofitt.xlsx
+    ├── P03_annotations.tsv
+    └── ss.xlsx   #sample sheet. 
+
