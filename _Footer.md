@@ -22,6 +22,8 @@ code
     ├── P03_annotations.tsv
     └── ss.xlsx   #sample sheet. 
 
-#Methodology
+# Methodology
+
+To focus on the effect of chemotherapy on the tumor microenvironment (TME) in the primary PDAC site, I analyzed 17 PDAC samples taken from the primary sites through resection (n=10) or Endoscopic Ultrasound–guided biopsy (EUS) (n=7), and I completely excluded the samples taken from the liver metastasis (n=10). Detailed sample sheet can be viewed here:  [Sample Sheet](https://github.com/Anyanasazoldyck/Werba-et-all-PDAC/blob/main/csv/ss.xl) 
 <img width="1750" height="873" alt="e7e52c77-fe67-4efa-a955-93f86c4f2c4d_1750x873" src="https://github.com/user-attachments/assets/72a3d147-3ce6-4fc5-9c4e-7292ff022727" />
-To focus on the effect of chemotherapy on the tumor microenvironment (TME) in the primary PDAC site, I analyzed 17 PDAC samples taken from the primary sites through resection (n=10) or Endoscopic Ultrasound–guided biopsy (EUS) (n=7), and I completely excluded the samples taken from the liver metastasis (n=10). Detailed [Sample Sheet](https://github.com/Anyanasazoldyck/Werba-et-all-PDAC/blob/main/csv/ss.xl) 
+
