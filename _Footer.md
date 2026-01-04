@@ -31,4 +31,11 @@ I used the Seurat (version 5.3.0) pipeline to perform the quality control, data 
 
 Moffitt's signature was used to classify epithelial cells into basal and classical using the `AddModuleScore` function. 
 Pathway analysis was performed using ClusterProfiler::GSEA (ClusterProfiler version 4.14.6). Cell-cell communication was explored using the CellChat package (version 2.2.0).
-  
+
+
+# Key Findings 
+All conclusions can be found with more details on my [Substack page](https://substack.com/@nerdychitchat?)
+
+![Plot 1: Identification of the PDAC TME Cell Types](https://github.com/user-attachments/assets/29f557f0-0c32-43da-933c-e445c9f6ba88)
+
+<img width="1500" height="1500" alt="2" src="https://github.com/user-attachments/assets/9fc563b9-8880-4be5-a35f-5d4806b6500e" />
