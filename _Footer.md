@@ -30,5 +30,5 @@ To focus on the effect of chemotherapy on the tumor microenvironment (TME) in th
 I used the Seurat (version 5.3.0) pipeline to perform the quality control, data integration, dimensionality reduction, and visualize UMAPs using the `Dimplot ()` function. I used DoubletFinder (version 2.0.6) to detect and remove doublets from each sample individually before integration. The samples were then integrated using [RPCA-based integration](https://satijalab.org/seurat/articles/integration_rpca.html). I must note that in the reference paper, Werba et al (2023) use [CCA](https://satijalab.org/seurat/reference/ccaintegration) integration method, and the reason for changing the integration methodology is to preserve the biological differences and to reduce run time. 
 
 Moffitt's signature was used to classify epithelial cells into basal and classical using the `AddModuleScore` function. 
-Pathway analysis was performed using ClusterProfiler::GSEA (ClusterProfiler version 4.14.6). 
+Pathway analysis was performed using ClusterProfiler::GSEA (ClusterProfiler version 4.14.6). Cell-cell communication was explored using the CellChat package (version 2.2.0).
   
