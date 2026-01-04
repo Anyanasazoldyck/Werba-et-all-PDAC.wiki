@@ -38,4 +38,5 @@ All conclusions can be found with more details on my [Substack page](https://sub
 
 ![Plot 1: Identification of the PDAC TME Cell Types](https://github.com/user-attachments/assets/29f557f0-0c32-43da-933c-e445c9f6ba88)
 
-<img width="1500" height="1500" alt="2" src="https://github.com/user-attachments/assets/9fc563b9-8880-4be5-a35f-5d4806b6500e" />
+![Plot 2 : Proportions of Cell Types](<img width="1500" height="1500" alt="2" src="https://github.com/user-attachments/assets/f708653f-d669-45e4-8d84-c2b2a2a236b9" />
+)
