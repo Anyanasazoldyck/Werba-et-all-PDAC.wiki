@@ -4,7 +4,7 @@ PDAC is notoriously difficult to treat, and it is also known for its very dynami
 **Werba et al.** (2023) https://doi.org/10.1038/s41467-023-36296-4
 
 
-# The repository outline is as follows 
+# The Repository Guid
 
 code
 ├── cellchat.R
@@ -27,3 +27,8 @@ code
 To focus on the effect of chemotherapy on the tumor microenvironment (TME) in the primary PDAC site, I analyzed 17 PDAC samples taken from the primary sites through resection (n=10) or Endoscopic Ultrasound–guided biopsy (EUS) (n=7), and I completely excluded the samples taken from the liver metastasis (n=10). Detailed sample sheet can be viewed here:  [Sample Sheet](https://github.com/Anyanasazoldyck/Werba-et-all-PDAC/blob/main/csv/ss.xl) 
 <img width="1750" height="873" alt="e7e52c77-fe67-4efa-a955-93f86c4f2c4d_1750x873" src="https://github.com/user-attachments/assets/72a3d147-3ce6-4fc5-9c4e-7292ff022727" />
 
+I used the Seurat (version 5.3.0) pipeline to perform the quality control, data integration, dimensionality reduction, and visualize UMAPs using the `Dimplot ()` function. I used DoubletFinder (version 2.0.6) to detect and remove doublets from each sample individually before integration. The samples were then integrated using [RPCA-based integration](https://satijalab.org/seurat/articles/integration_rpca.html). I must note that in the reference paper, Werba et al (2023) use [CCA](https://satijalab.org/seurat/reference/ccaintegration) integration method, and the reason for changing the integration methodology is to preserve the biological differences and to reduce run time. 
+
+Moffitt's signature was used to classify epithelial cells into basal and classical using the `AddModuleScore` function. 
+Pathway analysis was performed using ClusterProfiler::GSEA (ClusterProfiler version 4.14.6). 
+  
