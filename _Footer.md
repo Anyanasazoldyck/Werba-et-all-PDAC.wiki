@@ -42,5 +42,26 @@ All conclusions can be found with more details on my [Substack page](https://sub
 
 ![Plot 2 : Proportions of Cell Types](https://github.com/user-attachments/assets/f708653f-d669-45e4-8d84-c2b2a2a236b9)
 
-## Epithelial cell compartment of PDAC is Heterogenous 
-![Plot 3 : epithelial compartment](https://github.com/user-attachments/assets/2f0818c0-bb32-4b97-aa1d-271c94a8d920)
+## Epithelial cell compartment of PDAC is heterogeneous, unlike the associated TME
+Tumor-associated microenvironments are more similar across samples compared to the epithelial compartment. This may indicate that it is more feasible to target the tumor microenvironment in PDAC.
+![Plot 3 : epithelial cell compartment](https://github.com/user-attachments/assets/1d3b5c83-3225-446a-97f4-26eea80e7982)
+![Plot 4 : epithelial cell compartment](https://github.com/user-attachments/assets/c2b05279-8465-43d3-9fd8-782634857ff2)
+
+
+## Classification of the epithelial cell compartment into Basal and Classical. 
+ I have used AddModuleScore() to classify cancer cells into Classical and Basal types based on their transcriptional profile using the genes mentioned in this study (Moffitt et al.,2015). All samples were a mix of basal and classical subtypes except for P08, which was entirely made of the classic subtype (Similar to the reference study).When dividing the samples based on their exposure to chemotherapy into naive and treated, at first glance, it appears that the treated samples contain more basal-type cells. However, upon closer examination, most of the basal cells in the treated samples came from a single sample (P03). After removing this sample and recreating the plots, naive and treated cells show very similar distributions of Moffitt subtypes.
+
+![Plot 5 : epithelial compartment](https://github.com/user-attachments/assets/2f0818c0-bb32-4b97-aa1d-271c94a8d920)
+![alt](https://github.com/user-attachments/assets/3d5d3ae5-cb4f-47ca-ab07-3306092b05a7)
+
+## Treated cancer cells have increased angiogenesis. 
+GSEA analysis using hallmark gene collection as a reference revealed that chemotherapy results in increased angiogenesis in cancer cells (Similar to the reference study). I used p.adjust<0.05 to consider the pathway significant.
+![alt](https://github.com/user-attachments/assets/11e4c9a6-3288-4180-a795-086398b7dd5c)
+
+##Cell-Cell interaction 
+CellChat analysis revealed that chemotherapy treatment attenuated cell–cell communication between epithelial cells and both lymphoid and myeloid compartments. In contrast, interactions between epithelial cells and cancer-associated fibroblasts (CAFs) were enhanced following treatment. Notably, several signaling pathways—including FGF, CALCR, IGF, OSM, and KLK—emerged exclusively in the treatment cohort and were absent in the naive (untreated) group.
+
+
+![alt](https://github.com/user-attachments/assets/0f4b437b-5ab8-42ab-99c0-c66265d6e435)
+![alt](https://github.com/user-attachments/assets/537d22c0-220f-4d90-9faf-f688bbb20adb)
+
