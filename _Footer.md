@@ -36,6 +36,11 @@ Pathway analysis was performed using ClusterProfiler::GSEA (ClusterProfiler vers
 # Key Findings 
 All conclusions can be found with more details on my [Substack page](https://substack.com/@nerdychitchat?)
 
+##  Identification of The Major TME Subtypes in PDAC Primary Tumors 
+
 ![Plot 1: Identification of the PDAC TME Cell Types](https://github.com/user-attachments/assets/29f557f0-0c32-43da-933c-e445c9f6ba88)
 
 ![Plot 2 : Proportions of Cell Types](https://github.com/user-attachments/assets/f708653f-d669-45e4-8d84-c2b2a2a236b9)
+
+## Epithelial cell compartment of PDAC is Heterogenous 
+![Plot 3 : epithelial compartment](https://github.com/user-attachments/assets/2f0818c0-bb32-4b97-aa1d-271c94a8d920)
